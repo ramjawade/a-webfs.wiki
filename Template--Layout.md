@@ -1,0 +1,2 @@
+* Here we can have multiple template for our application.
+* If we have a micro-frontend application and you want different theme for different application then here we can create multiple template and use accordingly.
